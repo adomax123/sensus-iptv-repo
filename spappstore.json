@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "name": "sensus-iptv-repo",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000F1",
+      "name": "SensusIPTV",
+      "version": "1.6.0",
+      "versionCode": 1600,
+      "summary": "",
+      "author": "",
+      "url": "packages/0x000000F1-1.6.0.zip",
+      "size": 758337,
+      "sha256": "d93ad0788e1e30844d40c536d4c3e12de9e8fc6259a485fe2092cb7cbbad926d"
+    }
+  ]
+}
