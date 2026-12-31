@@ -6,14 +6,21 @@
     {
       "id": "0x000000F1",
       "name": "SensusIPTV",
-      "version": "1.7.0",
-      "versionCode": 1700,
+      "version": "1.7.1",
+      "versionCode": 1710,
       "summary": "",
       "author": "",
-      "url": "packages/0x000000F1-1.7.0.zip",
-      "size": 746271,
-      "sha256": "7e649df0451dd1b7d1bb9164a8b56b616508fd7f5eb223433de4afc2a4ff7ea9",
+      "url": "packages/0x000000F1-1.7.1.zip",
+      "size": 746040,
+      "sha256": "0b2c0876fa86de656ef573462a77765f83f6ecba424eccc1994ad88f259f2a9f",
       "versions": [
+        {
+          "version": "1.7.0",
+          "versionCode": 1700,
+          "url": "packages/0x000000F1-1.7.0.zip",
+          "size": 746271,
+          "sha256": "7e649df0451dd1b7d1bb9164a8b56b616508fd7f5eb223433de4afc2a4ff7ea9"
+        },
         {
           "version": "1.6.9",
           "versionCode": 1600,
